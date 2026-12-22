@@ -4,55 +4,83 @@ on:
   # Täglich um 06:00 UTC
   schedule:
     - cron: '0 6 * * *'
-  # Manuell triggern (z.B. für V-Dem nach neuem Jahres-Release)
+  # Manuell triggern
   workflow_dispatch:
     inputs:
-      update_vdem:
-        description: 'V-Dem updaten (URL unten anpassen falls neue Version)'
+      force_vdem:
+        description: 'V-Dem neu herunterladen, auch wenn die Version schon aktuell ist'
         type: boolean
         default: false
       vdem_url:
-        description: 'V-Dem ZIP URL (leer = default in fetch-vdem.js)'
+        description: 'V-Dem ZIP URL (leer = neueste Version automatisch erkennen)'
         type: string
         required: false
 
 permissions:
   contents: write
+  actions: write # startet den Deploy-Workflow
+
+concurrency:
+  group: update-data-${{ github.ref }}
 
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
-          node-version: 20
-          cache: npm
+          node-version: 24
 
-      - name: Install dependencies
-        run: npm ci
-
+      # Jede Quelle läuft unabhängig: fällt eine aus, werden die anderen trotzdem aktualisiert.
+      # Der letzte Schritt markiert den Lauf dann als fehlgeschlagen (GitHub schickt eine Mail).
       - name: Update World Bank data
+        id: worldbank
+        continue-on-error: true
         run: node scripts/fetch-worldbank.js
 
+      - name: Update Freedom House data
+        id: freedomhouse
+        continue-on-error: true
+        run: node scripts/fetch-freedom-house.js
+
       - name: Update V-Dem data
-        if: ${{ github.event.inputs.update_vdem == 'true' }}
+        id: vdem
+        continue-on-error: true
         env:
-          VDEM_URL: ${{ github.event.inputs.vdem_url }}
+          VDEM_FORCE: ${{ inputs.force_vdem }}
+          VDEM_URL: ${{ inputs.vdem_url }}
         run: node scripts/fetch-vdem.js
 
-      - name: Check for changes
-        id: changes
-        run: |
-          git diff --quiet public/ && echo "changed=false" >> $GITHUB_OUTPUT || echo "changed=true" >> $GITHUB_OUTPUT
-
-      - name: Commit and push updated data
-        if: steps.changes.outputs.changed == 'true'
+      - name: Commit, push and deploy updated data
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add public/world-bank-income-data.json public/regime-data.json public/freedom-house-data.json
-          git commit -m "chore: update data sources [$(date +'%Y-%m-%d')]"
-          git push
+          git add public data
+
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update data sources [$(date +'%Y-%m-%d')]"
+            git push
+            # Pushes mit dem GITHUB_TOKEN lösen keine Workflows aus, darum hier von Hand
+            gh workflow run deploy.yml --ref "$GITHUB_REF_NAME"
+          elif [ $(( ($(date +%s) - $(git log -1 --format=%ct)) / 86400 )) -ge 45 ]; then
+            # GitHub schaltet Zeitpläne in öffentlichen Repos nach 60 Tagen ohne Aktivität ab
+            git commit --allow-empty -m "chore: keep scheduled data updates active"
+            git push
+          else
+            echo "Data is already up to date"
+          fi
+
+      - name: Report failed sources
+        if: >-
+          steps.worldbank.outcome == 'failure' ||
+          steps.freedomhouse.outcome == 'failure' ||
+          steps.vdem.outcome == 'failure'
+        run: |
+          echo "::error::Failed source(s): World Bank ${{ steps.worldbank.outcome }}, Freedom House ${{ steps.freedomhouse.outcome }}, V-Dem ${{ steps.vdem.outcome }}"
+          exit 1

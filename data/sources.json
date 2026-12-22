@@ -1,0 +1,18 @@
+{
+  "regime": {
+    "version": "v16",
+    "year": 2025
+  },
+  "freedom": {
+    "edition": 2026
+  },
+  "income": {
+    "fiscalYear": 2027,
+    "gniYear": 2025,
+    "lowMax": "1,175",
+    "lowerMiddleMin": "1,176",
+    "lowerMiddleMax": "4,635",
+    "upperMiddleMin": "4,636",
+    "upperMiddleMax": "14,375"
+  }
+}

@@ -5,10 +5,12 @@
  *   public/regime-data.json        — current year (used for map colors)
  *   public/regime-timeseries.json  — 10-year history per country (used for sparklines)
  *
- * V-Dem releases data annually (usually Feb/March).
- * Latest releases: https://v-dem.net/data/the-v-dem-dataset/
+ * V-Dem releases data annually (usually Feb/March). The newest version is detected
+ * from https://v-dem.net/data/the-v-dem-dataset/ and only downloaded if it is not
+ * already in public/.
  *
  * Run with: node scripts/fetch-vdem.js
+ * Force download: VDEM_FORCE=true node scripts/fetch-vdem.js
  * Override URL:  VDEM_URL=https://... node scripts/fetch-vdem.js
  * Override year: VDEM_YEAR=2023 node scripts/fetch-vdem.js
  */
@@ -16,6 +18,7 @@
 const fs = require('fs');
 const path = require('path');
 const https = require('https');
+const { readSources, writeSource } = require('./lib/sources');
 
 // Parse a single CSV row respecting double-quoted fields (which may contain commas)
 function parseCSVRow(line) {
@@ -44,8 +47,19 @@ function parseCSVRow(line) {
   return fields;
 }
 
-const VDEM_URL = process.env.VDEM_URL ||
-  'https://v-dem.net/media/datasets/V-Dem-CY-FullOthers-v15_csv.zip';
+const DATASET_PAGE = 'https://v-dem.net/data/the-v-dem-dataset/';
+const MIN_COUNTRIES = 170;
+
+// The dataset page links the current release as ".../country-year-v-dem-fullothers-v16/".
+// Point releases drop the dot there (v11.1 → v111) but keep it in the file name.
+async function detectLatestVersion() {
+  const html = (await downloadToBuffer(DATASET_PAGE)).toString('utf-8');
+  const versions = [...html.matchAll(/country-year-v-dem-fullothers-v(\d{2})(\d*)/g)]
+    .map(([, major, minor]) => (minor ? `${major}.${minor}` : major))
+    .sort((a, b) => parseFloat(b) - parseFloat(a));
+  if (!versions.length) throw new Error(`No V-Dem version found on ${DATASET_PAGE}`);
+  return `v${versions[0]}`;
+}
 
 // If VDEM_YEAR is set, use it; otherwise auto-detect from CSV (set after parsing header)
 const OVERRIDE_YEAR = process.env.VDEM_YEAR || null;
@@ -75,6 +89,19 @@ function downloadToBuffer(url) {
 }
 
 async function main() {
+  let VDEM_URL = process.env.VDEM_URL;
+  let version;
+  if (VDEM_URL) {
+    version = (VDEM_URL.match(/-(v\d+(?:\.\d+)?)_csv/) || [])[1] || 'custom';
+  } else {
+    version = await detectLatestVersion();
+    if (readSources().regime?.version === version && !OVERRIDE_YEAR && process.env.VDEM_FORCE !== 'true') {
+      console.log(`✓ V-Dem ${version} is already the current version, nothing to download`);
+      return;
+    }
+    VDEM_URL = `https://v-dem.net/media/datasets/V-Dem-CY-FullOthers-${version}_csv.zip`;
+  }
+
   console.log(`Downloading V-Dem data from ${VDEM_URL}...`);
   const zipBuffer = await downloadToBuffer(VDEM_URL);
 
@@ -192,6 +219,12 @@ async function main() {
     }
   }
 
+  // Never overwrite good data with a partial parse
+  const countryCount = Object.keys(regimeData).length;
+  if (countryCount < MIN_COUNTRIES) {
+    throw new Error(`Expected at least ${MIN_COUNTRIES} countries, got ${countryCount}`);
+  }
+
   const publicDir = path.join(__dirname, '../public');
   fs.writeFileSync(
     path.join(publicDir, 'regime-data.json'),
@@ -204,6 +237,8 @@ async function main() {
     JSON.stringify(filteredTimeseries, null, 2)
   );
   console.log(`✓ regime-timeseries.json: ${Object.keys(filteredTimeseries).length} countries (${TIMESERIES_START}–${CURRENT_YEAR})`);
+
+  writeSource('regime', { version, year: Number(CURRENT_YEAR) });
 
   // Cleanup
   fs.rmSync(tmpZip, { force: true });

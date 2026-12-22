@@ -1,14 +1,18 @@
 "use client"
 
+import sources from '../data/sources.json'
+
+const { regime, freedom, income } = sources
+
 const SOURCES = {
   regime: {
     label: 'Political Regime',
     color: '#1d4ed8',
     fullName: 'Varieties of Democracy (V-Dem)',
     url: 'https://www.v-dem.net',
-    lastUpdated: '2025 (covers up to 2024)',
+    lastUpdated: `${regime.version} (covers up to ${regime.year})`,
     coverage: '179 countries',
-    coverageNote: 'A small number of territories are not covered: disputed or unrecognised regions (Western Sahara, Kosovo, Northern Cyprus, Somaliland), overseas territories (Falkland Islands, Puerto Rico, New Caledonia, Greenland), and Antarctica. Countries where current-year data is not yet available use the most recent year on record.',
+    coverageNote: 'A small number of territories are not covered: disputed or unrecognised regions (Western Sahara, Northern Cyprus, Somaliland), overseas territories (Falkland Islands, Puerto Rico, New Caledonia, Greenland), and Antarctica. Countries where current-year data is not yet available use the most recent year on record.',
     methodology: `V-Dem is a research project based at the University of Gothenburg. Over 3,500 country experts worldwide score political conditions using standardized questionnaires. Their answers feed into statistical models that produce comparable scores across countries and time.
 
 The "Regimes of the World" classification (Anna Lührmann et al., 2018) combines two underlying indices:
@@ -45,31 +49,31 @@ Where the primary V-Dem survey is incomplete for a given year, this map uses the
     color: '#15803d',
     fullName: 'Freedom House — Freedom in the World',
     url: 'https://freedomhouse.org',
-    lastUpdated: 'Annual (2024 edition)',
-    coverage: '195 countries and territories',
-    coverageNote: 'Near-complete global coverage including disputed territories.',
+    lastUpdated: `${freedom.edition} edition (covers ${freedom.edition - 1})`,
+    coverage: '195 countries',
+    coverageNote: 'All 195 countries rated by Freedom House. The disputed territories it rates separately (e.g. Western Sahara, Northern Cyprus, Somaliland) are not shown.',
     methodology: `Freedom House is a U.S.-based independent watchdog organisation founded in 1941. Their "Freedom in the World" report has been published annually since 1973 and is one of the most widely cited political freedom assessments.
 
 Each country is evaluated by a team of regional analysts and expert advisors using a standardized checklist:
 • Political Rights (10 questions): Electoral process, political pluralism, government functioning — scored 0–40
 • Civil Liberties (15 questions): Freedom of expression, rule of law, personal autonomy — scored 0–60
 
-Total score (0–100) determines the category. Ratings are reviewed by senior analysts and an academic advisory board before publication.`,
+The two scores are weighted equally and their combination determines the category, so a country's total (0–100) can fall slightly outside the typical ranges below. Ratings are reviewed by senior analysts and an academic advisory board before publication.`,
     categories: [
       {
         name: 'Free',
         color: '#2E7D32',
-        description: 'Score 70–100. Citizens enjoy open political competition, a climate of respect for civil liberties, significant independent civic life, and independent media.',
+        description: 'Typically a score of 70–100. Citizens enjoy open political competition, a climate of respect for civil liberties, significant independent civic life, and independent media.',
       },
       {
         name: 'Partly Free',
         color: '#FFA726',
-        description: 'Score 40–69. Some political rights and civil liberties exist but are limited by factors such as corruption, weak rule of law, ethnic conflict, or dominant political parties.',
+        description: 'Typically a score of 40–69. Some political rights and civil liberties exist but are limited by factors such as corruption, weak rule of law, ethnic conflict, or dominant political parties.',
       },
       {
         name: 'Not Free',
         color: '#8B0000',
-        description: 'Score 0–39. Basic political rights are absent and civil liberties are widely and systematically denied.',
+        description: 'Typically a score of 0–39. Basic political rights are absent and civil liberties are widely and systematically denied.',
       },
     ],
   },
@@ -79,34 +83,34 @@ Total score (0–100) determines the category. Ratings are reviewed by senior an
     color: '#1976D2',
     fullName: 'World Bank — Country Income Classifications',
     url: 'https://datahelpdesk.worldbank.org/knowledgebase/articles/906519',
-    lastUpdated: 'Updated annually on July 1',
+    lastUpdated: `Fiscal year ${income.fiscalYear} (based on ${income.gniYear} GNI)`,
     coverage: '217 economies',
     coverageNote: 'A small number of territories and disputed regions are not classified.',
     methodology: `The World Bank classifies every economy by Gross National Income (GNI) per capita, calculated using the Atlas method — a conversion that smooths out exchange rate fluctuations by using a three-year average.
 
 GNI per capita measures the total income earned by a country's residents (including income from abroad) divided by the population. It differs from GDP in that it captures income flows across borders.
 
-Thresholds are updated each year on July 1 based on the previous year's data. The 2024 thresholds are:`,
+Thresholds are updated each year on July 1 based on the previous year's data. The current thresholds (fiscal year ${income.fiscalYear}, based on ${income.gniYear} GNI) are:`,
     categories: [
       {
         name: 'High Income',
         color: '#1976D2',
-        description: 'GNI per capita above $14,005. Includes most of Western Europe, North America, Japan, South Korea, and Australia.',
+        description: `GNI per capita above $${income.upperMiddleMax}. Includes most of Western Europe, North America, Japan, South Korea, and Australia.`,
       },
       {
         name: 'Upper Middle Income',
         color: '#4CAF50',
-        description: 'GNI per capita $4,516–$14,005. Includes China, Brazil, Mexico, South Africa, and much of South America.',
+        description: `GNI per capita $${income.upperMiddleMin}–$${income.upperMiddleMax}. Includes China, Brazil, Mexico, South Africa, and much of South America.`,
       },
       {
         name: 'Lower Middle Income',
         color: '#FFA726',
-        description: 'GNI per capita $1,146–$4,515. Includes India, Nigeria, Egypt, and much of Southeast Asia.',
+        description: `GNI per capita $${income.lowerMiddleMin}–$${income.lowerMiddleMax}. Includes India, Nigeria, Egypt, and much of Southeast Asia.`,
       },
       {
         name: 'Low Income',
         color: '#D32F2F',
-        description: 'GNI per capita $1,145 or below. Concentrated in Sub-Saharan Africa and parts of South and Southeast Asia.',
+        description: `GNI per capita $${income.lowMax} or below. Concentrated in Sub-Saharan Africa and parts of South and Southeast Asia.`,
       },
     ],
   },

@@ -97,10 +97,12 @@ function RegimeHistory({ isoCode, timeseries }) {
   )
 }
 
+// Natural Earth sets ISO codes to '-99' for places without an official one.
+// Kosovo is 'KOS' there but 'XKX' in all three datasets.
 function getIsoCode(geo) {
-  return geo.properties.ISO_A3 === '-99'
-    ? geo.properties.ISO_A3_EH
-    : geo.properties.ISO_A3
+  const { ISO_A3, ISO_A3_EH, ADM0_A3 } = geo.properties
+  const code = [ISO_A3, ISO_A3_EH, ADM0_A3].find(c => c && c !== '-99')
+  return code === 'KOS' ? 'XKX' : code
 }
 
 export default function WorldMap() {

@@ -10,6 +10,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { writeSource } = require('./lib/sources');
 
 const URL = 'https://freedomhouse.org/country/scores';
 const EXPECTED_COUNTRIES = 195;
@@ -251,6 +252,7 @@ async function main() {
 
   const outputPath = path.join(__dirname, '../public/freedom-house-data.json');
   fs.writeFileSync(outputPath, JSON.stringify(freedomData, null, 2));
+  writeSource('freedom', { edition: Number([...editions][0]) });
   console.log(`✓ freedom-house-data.json: ${count} countries (${[...editions][0]} edition)`);
 }
 

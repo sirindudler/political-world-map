@@ -16,7 +16,7 @@ An interactive world map that makes global political and economic data approacha
 | **Freedom Status** | [Freedom House](https://freedomhouse.org/) | 195 countries | Not Free · Partly Free · Free |
 | **Income Level** | [World Bank](https://datahelpdesk.worldbank.org/knowledgebase/articles/906519) | 217 economies | Low · Lower Middle · Upper Middle · High |
 
-All datasets reflect the most recent available year (V-Dem v16 and Freedom in the World 2026, both covering 2025, and World Bank fiscal year 2027). Click the **?** button on the map to read exactly how each source collects its data and what each category means.
+All datasets reflect the most recent available year (the exact editions are listed in [`data/sources.json`](data/sources.json)). Click the **?** button on the map to read exactly how each source collects its data and what each category means.
 
 ---
 
@@ -63,7 +63,9 @@ npm start       # serve production build
 
 ## Updating data
 
-All processed JSON files are committed to the repo. To refresh from upstream sources:
+All processed JSON files are committed to the repo. A daily GitHub Action checks all three sources, commits new editions and deploys them. If a source fails, the other two still update and the run is marked as failed.
+
+To refresh by hand:
 
 ```bash
 # Download latest V-Dem dataset and regenerate regime + timeseries JSON
@@ -94,10 +96,12 @@ components/
   DataSourcesModal.jsx         # "?" explainer — methodology and category definitions
 public/
   world-countries.json         # Country geometries (Natural Earth 110m GeoJSON)
-  regime-data.json             # V-Dem regime classifications (2025)
-  regime-timeseries.json       # V-Dem 10-year history per country (2016–2025)
+  regime-data.json             # V-Dem regime classifications (latest year)
+  regime-timeseries.json       # V-Dem 10-year history per country
   freedom-house-data.json      # Freedom House freedom status
   world-bank-income-data.json  # World Bank income classifications
+data/
+  sources.json                 # Which edition of each dataset is in public/
 scripts/
   fetch-vdem.js                # Downloads V-Dem CSV → regime-data.json + regime-timeseries.json
   fetch-worldbank.js           # Downloads World Bank API → world-bank-income-data.json
@@ -107,7 +111,7 @@ scripts/
   process-vdem-timeseries.js   # Standalone: converts V-Dem CSV → regime-timeseries.json
 .github/workflows/
   deploy.yml                   # GitHub Pages deploy on push to main
-  update-data.yml              # Daily data refresh via GitHub Actions
+  update-data.yml              # Daily data refresh and deploy via GitHub Actions
 ```
 
 ---

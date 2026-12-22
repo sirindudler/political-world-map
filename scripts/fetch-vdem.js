@@ -45,7 +45,7 @@ function parseCSVRow(line) {
 }
 
 const VDEM_URL = process.env.VDEM_URL ||
-  'https://v-dem.net/media/datasets/V-Dem-CY-FullOthers-v15_csv.zip';
+  'https://v-dem.net/media/datasets/V-Dem-CY-FullOthers-v16_csv.zip';
 
 // If VDEM_YEAR is set, use it; otherwise auto-detect from CSV (set after parsing header)
 const OVERRIDE_YEAR = process.env.VDEM_YEAR || null;

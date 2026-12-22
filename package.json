@@ -9,7 +9,8 @@
     "lint": "next lint",
     "update:worldbank": "node scripts/fetch-worldbank.js",
     "update:vdem": "node scripts/fetch-vdem.js",
-    "update:all": "npm run update:worldbank && npm run update:vdem",
+    "update:freedomhouse": "node scripts/fetch-freedom-house.js",
+    "update:all": "npm run update:worldbank && npm run update:freedomhouse && npm run update:vdem",
     "process:timeseries": "node scripts/process-vdem-timeseries.js"
   },
   "dependencies": {

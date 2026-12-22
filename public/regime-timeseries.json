@@ -1,6 +1,5 @@
 {
   "MEX": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -9,10 +8,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "SUR": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -21,10 +20,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "SWE": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -33,10 +32,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "CHE": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -45,10 +44,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "GHA": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -57,10 +56,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "ZAF": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -69,10 +68,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "JPN": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -81,10 +80,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "MMR": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -93,10 +92,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "RUS": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -105,10 +104,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "ALB": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -117,10 +116,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Autocracy"
   },
   "EGY": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -129,10 +128,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "YEM": {
-    "2015": "Electoral Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -141,10 +140,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "COL": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -153,10 +152,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "POL": {
-    "2015": "Liberal Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -165,10 +164,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "BRA": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -177,10 +176,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "USA": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -189,10 +188,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Electoral Democracy"
   },
   "PRT": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -201,10 +200,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "SLV": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -213,10 +212,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "BGD": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -225,10 +224,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Closed Autocracy"
   },
   "BOL": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -237,10 +236,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "HTI": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -249,10 +248,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "HND": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -261,10 +260,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "MLI": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Autocracy",
@@ -273,10 +272,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "PAK": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -285,10 +284,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "PER": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -297,10 +296,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "SEN": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -309,10 +308,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "SSD": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -321,10 +320,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "SDN": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -333,10 +332,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "VNM": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Electoral Autocracy",
@@ -345,10 +344,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "AFG": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -357,10 +356,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "ARG": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -369,10 +368,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "ETH": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -381,10 +380,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "IND": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -393,10 +392,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "KEN": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -405,10 +404,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "PRK": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -417,10 +416,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "KOR": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -429,10 +428,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Liberal Democracy"
   },
   "XKX": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -441,10 +440,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "LBN": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -453,10 +452,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "NGA": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -465,22 +464,22 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Democracy"
   },
   "PHL": {
-    "2015": "Electoral Democracy",
-    "2016": "Electoral Democracy",
-    "2017": "Electoral Democracy",
+    "2016": "Electoral Autocracy",
+    "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
     "2019": "Electoral Autocracy",
     "2020": "Electoral Autocracy",
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "TZA": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -489,10 +488,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "TWN": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -501,10 +500,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "THA": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -513,10 +512,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "UGA": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -525,10 +524,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "VEN": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -537,10 +536,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "BEN": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -549,10 +548,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "BTN": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -561,10 +560,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "BFA": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -573,10 +572,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "KHM": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -585,10 +584,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "IDN": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -597,10 +596,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "MOZ": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -609,10 +608,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "NPL": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -621,10 +620,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "NIC": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -633,10 +632,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "NER": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -645,10 +644,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "ZMB": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -657,10 +656,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Autocracy"
   },
   "ZWE": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -669,10 +668,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "GIN": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -681,10 +680,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "CIV": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -693,10 +692,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "MRT": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -705,10 +704,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "CAN": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -717,10 +716,10 @@
     "2021": "Liberal Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "AUS": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -729,10 +728,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "BWA": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -741,10 +740,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "BDI": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -753,10 +752,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "CPV": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -765,10 +764,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "CAF": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -777,22 +776,22 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "CHL": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
-    "2018": "Electoral Democracy",
+    "2018": "Liberal Democracy",
     "2019": "Electoral Democracy",
     "2020": "Electoral Democracy",
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "CRI": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -801,10 +800,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "TLS": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -813,10 +812,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "ECU": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -825,10 +824,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "FRA": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -837,10 +836,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "DEU": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -849,10 +848,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "GTM": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -861,10 +860,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "IRN": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -873,10 +872,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "IRQ": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -885,10 +884,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "IRL": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -897,10 +896,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "ITA": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -909,10 +908,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "JOR": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -921,10 +920,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "LVA": {
-    "2015": "Liberal Democracy",
     "2016": "Electoral Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -933,10 +932,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "LSO": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -945,10 +944,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "LBR": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -957,10 +956,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "MWI": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -969,10 +968,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "MDV": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -981,10 +980,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "MNG": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -993,10 +992,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Democracy"
   },
   "MAR": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -1005,10 +1004,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "NLD": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -1017,10 +1016,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "PAN": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -1029,10 +1028,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "PNG": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1041,10 +1040,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "QAT": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -1053,10 +1052,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "SLE": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -1065,10 +1064,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "ESP": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -1077,10 +1076,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "SYR": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -1089,10 +1088,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "TUN": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -1101,10 +1100,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "TUR": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1113,10 +1112,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "UKR": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1125,10 +1124,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "GBR": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -1137,10 +1136,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "URY": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -1149,10 +1148,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "DZA": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1161,10 +1160,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "AGO": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1173,10 +1172,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "ARM": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Democracy",
@@ -1185,10 +1184,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "AZE": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1197,10 +1196,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "BLR": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1209,10 +1208,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "CMR": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1221,10 +1220,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "TCD": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1233,10 +1232,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "CHN": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -1245,10 +1244,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "COD": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1257,10 +1256,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "COG": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1269,10 +1268,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "DJI": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1281,10 +1280,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "DOM": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -1293,10 +1292,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "ERI": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -1305,10 +1304,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "GAB": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1317,22 +1316,22 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "GMB": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
-    "2017": "Electoral Democracy",
+    "2017": "Electoral Autocracy",
     "2018": "Electoral Democracy",
     "2019": "Electoral Democracy",
     "2020": "Electoral Autocracy",
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "GEO": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -1341,22 +1340,22 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "GNB": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
-    "2017": "Electoral Democracy",
+    "2017": "Electoral Autocracy",
     "2018": "Electoral Democracy",
     "2019": "Electoral Democracy",
     "2020": "Electoral Democracy",
     "2021": "Electoral Democracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Closed Autocracy"
   },
   "JAM": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -1365,10 +1364,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "KAZ": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1377,10 +1376,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "KGZ": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1389,10 +1388,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "LAO": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -1401,10 +1400,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "LBY": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -1413,22 +1412,22 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "MDG": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
     "2019": "Electoral Autocracy",
-    "2020": "Electoral Democracy",
+    "2020": "Electoral Autocracy",
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "MDA": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -1437,10 +1436,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "NAM": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -1449,10 +1448,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "PSE": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1461,10 +1460,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "RWA": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1473,10 +1472,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "SOM": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -1485,10 +1484,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "LKA": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -1497,10 +1496,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "SWZ": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -1509,10 +1508,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "TJK": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1521,10 +1520,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "TGO": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1533,22 +1532,22 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "TTO": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
     "2019": "Liberal Democracy",
     "2020": "Liberal Democracy",
     "2021": "Electoral Democracy",
-    "2022": "Electoral Democracy",
-    "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2022": "Liberal Democracy",
+    "2023": "Liberal Democracy",
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "TKM": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Electoral Autocracy",
@@ -1557,10 +1556,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "PSG": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -1569,10 +1568,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "SML": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1581,10 +1580,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "UZB": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -1593,22 +1592,22 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "AUT": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
     "2019": "Liberal Democracy",
     "2020": "Liberal Democracy",
-    "2021": "Electoral Democracy",
-    "2022": "Electoral Democracy",
-    "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2021": "Liberal Democracy",
+    "2022": "Liberal Democracy",
+    "2023": "Liberal Democracy",
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "BHR": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -1617,10 +1616,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "BRB": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -1629,10 +1628,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "BEL": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -1641,10 +1640,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "BIH": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -1653,10 +1652,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Autocracy"
   },
   "BGR": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -1665,10 +1664,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "COM": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1677,10 +1676,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "HRV": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -1689,10 +1688,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "CUB": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -1701,10 +1700,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "CYP": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -1712,11 +1711,11 @@
     "2020": "Liberal Democracy",
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
-    "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2023": "Liberal Democracy",
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "CZE": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -1725,10 +1724,10 @@
     "2021": "Electoral Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "DNK": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -1737,10 +1736,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "GNQ": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1749,10 +1748,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "EST": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -1761,10 +1760,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "FJI": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1773,10 +1772,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "FIN": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -1785,22 +1784,22 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "GRC": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
     "2019": "Liberal Democracy",
-    "2020": "Liberal Democracy",
-    "2021": "Liberal Democracy",
+    "2020": "Electoral Democracy",
+    "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "GUY": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -1809,10 +1808,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Democracy"
   },
   "HKG": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -1821,10 +1820,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "ISL": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -1833,10 +1832,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "ISR": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -1845,10 +1844,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "KWT": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -1857,10 +1856,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "LTU": {
-    "2015": "Liberal Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -1869,10 +1868,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Liberal Democracy"
   },
   "LUX": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -1881,10 +1880,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "MKD": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -1893,10 +1892,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "MYS": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1905,10 +1904,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "MLT": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -1917,22 +1916,22 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "MUS": {
-    "2015": "Electoral Democracy",
-    "2016": "Electoral Democracy",
+    "2016": "Liberal Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
     "2019": "Electoral Democracy",
     "2020": "Electoral Democracy",
     "2021": "Electoral Democracy",
-    "2022": "Electoral Autocracy",
+    "2022": "Electoral Democracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Democracy"
   },
   "MNE": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -1941,10 +1940,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "NZL": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -1953,10 +1952,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "NOR": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -1965,10 +1964,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "OMN": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -1977,10 +1976,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "PRY": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -1989,10 +1988,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "ROU": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -2001,10 +2000,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "STP": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -2013,10 +2012,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "SAU": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -2025,10 +2024,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "SRB": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -2037,10 +2036,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "SYC": {
-    "2015": "Electoral Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -2049,10 +2048,10 @@
     "2021": "Liberal Democracy",
     "2022": "Liberal Democracy",
     "2023": "Liberal Democracy",
-    "2024": "Liberal Democracy"
+    "2024": "Liberal Democracy",
+    "2025": "Liberal Democracy"
   },
   "SGP": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -2061,22 +2060,22 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "SVK": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
     "2019": "Electoral Democracy",
-    "2020": "Electoral Democracy",
-    "2021": "Electoral Democracy",
-    "2022": "Electoral Democracy",
+    "2020": "Liberal Democracy",
+    "2021": "Liberal Democracy",
+    "2022": "Liberal Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "SVN": {
-    "2015": "Liberal Democracy",
     "2016": "Liberal Democracy",
     "2017": "Liberal Democracy",
     "2018": "Liberal Democracy",
@@ -2085,10 +2084,10 @@
     "2021": "Electoral Democracy",
     "2022": "Liberal Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "SLB": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -2097,10 +2096,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "VUT": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Democracy",
@@ -2109,10 +2108,10 @@
     "2021": "Electoral Democracy",
     "2022": "Electoral Democracy",
     "2023": "Electoral Democracy",
-    "2024": "Electoral Democracy"
+    "2024": "Electoral Democracy",
+    "2025": "Electoral Democracy"
   },
   "ARE": {
-    "2015": "Closed Autocracy",
     "2016": "Closed Autocracy",
     "2017": "Closed Autocracy",
     "2018": "Closed Autocracy",
@@ -2121,10 +2120,10 @@
     "2021": "Closed Autocracy",
     "2022": "Closed Autocracy",
     "2023": "Closed Autocracy",
-    "2024": "Closed Autocracy"
+    "2024": "Closed Autocracy",
+    "2025": "Closed Autocracy"
   },
   "HUN": {
-    "2015": "Electoral Democracy",
     "2016": "Electoral Democracy",
     "2017": "Electoral Democracy",
     "2018": "Electoral Autocracy",
@@ -2133,10 +2132,10 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   },
   "ZZB": {
-    "2015": "Electoral Autocracy",
     "2016": "Electoral Autocracy",
     "2017": "Electoral Autocracy",
     "2018": "Electoral Autocracy",
@@ -2145,6 +2144,7 @@
     "2021": "Electoral Autocracy",
     "2022": "Electoral Autocracy",
     "2023": "Electoral Autocracy",
-    "2024": "Electoral Autocracy"
+    "2024": "Electoral Autocracy",
+    "2025": "Electoral Autocracy"
   }
 }
